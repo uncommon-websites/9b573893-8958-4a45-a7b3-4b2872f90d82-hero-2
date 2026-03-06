@@ -1,0 +1,2 @@
+# 9b573893-8958-4a45-a7b3-4b2872f90d82-hero-2
+Hero section variant 2 for 9b573893-8958-4a45-a7b3-4b2872f90d82
